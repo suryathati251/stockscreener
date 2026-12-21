@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   🏆  TOP 10 STOCK RECOMMENDATIONS
-  Generated: 2026-12-18 12:10:16
+  Generated: 2026-12-21 14:31:56
   Methodology: Base score + analyst upside + quality + growth momentum
                Max 2 stocks per sector for diversification
 ════════════════════════════════════════════════════════════════════════
@@ -11,16 +11,16 @@
 
   ┌─ #1 TSM  —  Taiwan Semiconductor Manufactur
   │  Sector: Technology                      Action: STRONG BUY
-  │  Base Score:  87.3   Conviction Score: 135.3   Mkt Cap: $1.9T
+  │  Base Score:  87.3   Conviction Score: 135.3   Mkt Cap: $1.8T
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $357.07
+  │     Current Price : $355.06
   │     Analyst Target: $592.09  (20 analysts)
-  │     Upside        : +65.8%
+  │     Upside        : +66.8%
   │
   │  📊 QUALITY & PROFITABILITY
   │     ROE            : 42.0%
-  │     FCF Yield      : 56.3%
+  │     FCF Yield      : 56.6%
   │     Operating Mgn  : 58.0%
   │     Gross Margin   : 65.8%
   │
@@ -37,18 +37,46 @@
   │     🔥 HG High · 🏰 Wide Moat · ⭐ Compounder · 🚀 Accel Growth · 💎 Deep Value · 📈 Analyst Conviction · 💰 Income · 📐 Rule of 40 Elite
   └────────────────────────────────────────────────────────────────────
 
-  ┌─ #2 TNK  —  Teekay Tankers Ltd.
-  │  Sector: Energy                          Action: STRONG BUY
-  │  Base Score:  83.9   Conviction Score: 120.9   Mkt Cap: $3.0B
+  ┌─ #2 MU  —  Micron Technology, Inc.
+  │  Sector: Technology                      Action: STRONG BUY
+  │  Base Score:  86.6   Conviction Score: 125.6   Mkt Cap: $911.7B
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $87.06
+  │     Current Price : $806.37
+  │     Analyst Target: $1298.69  (45 analysts)
+  │     Upside        : +61.0%
+  │
+  │  📊 QUALITY & PROFITABILITY
+  │     ROE            : 104.0%
+  │     FCF Yield      : 5.2%
+  │     Operating Mgn  : 79.7%
+  │     Gross Margin   : 84.6%
+  │
+  │  🚀 GROWTH
+  │     Revenue Growth : 366.3%  ▲ accelerating (+239.0pp)
+  │     EPS Surprise   : N/A
+  │
+  │  🛡️  RISK
+  │     Debt/Equity    : 0.03
+  │     Beta           : 2.46
+  │     PEG Ratio      : 0.10
+  │
+  │  🏷️  SIGNAL FLAGS
+  │     🚀 Rocket · 🏰 Wide Moat · ⭐ Compounder · 🚀 Accel Growth · 💎 Deep Value · 📈 Analyst Conviction · 💰 Income · 📐 Rule of 40 Elite · ⚠️ High Beta
+  └────────────────────────────────────────────────────────────────────
+
+  ┌─ #3 TNK  —  Teekay Tankers Ltd.
+  │  Sector: Energy                          Action: STRONG BUY
+  │  Base Score:  83.8   Conviction Score: 120.8   Mkt Cap: $3.1B
+  │
+  │  💰 PRICE & TARGET
+  │     Current Price : $90.32
   │     Analyst Target: $108.40  (5 analysts)
-  │     Upside        : +24.5%
+  │     Upside        : +20.0%
   │
   │  📊 QUALITY & PROFITABILITY
   │     ROE            : 31.0%
-  │     FCF Yield      : 12.0%
+  │     FCF Yield      : 11.5%
   │     Operating Mgn  : 44.1%
   │     Gross Margin   : 54.7%
   │
@@ -65,14 +93,14 @@
   │     🔥 HG High · 🏰 Wide Moat · ⭐ Compounder · 🚀 Accel Growth · 💎 Deep Value · 💰 Income · 📐 Rule of 40 Elite
   └────────────────────────────────────────────────────────────────────
 
-  ┌─ #3 ZVRA  —  Zevra Therapeutics, Inc.
+  ┌─ #4 ZVRA  —  Zevra Therapeutics, Inc.
   │  Sector: Healthcare                      Action: BUY
-  │  Base Score:  75.8   Conviction Score: 120.8   Mkt Cap: $578M
+  │  Base Score:  75.8   Conviction Score: 120.8   Mkt Cap: $577M
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $9.72
+  │     Current Price : $9.69
   │     Analyst Target: $23.00  (8 analysts)
-  │     Upside        : +136.6%
+  │     Upside        : +137.4%
   │
   │  📊 QUALITY & PROFITABILITY
   │     ROE            : 42.0%
@@ -93,18 +121,18 @@
   │     🔥 HG High · 🏰 Wide Moat · ⭐ Compounder · 🚀 Accel Growth · 💎 Deep Value · 📐 Rule of 40 Elite
   └────────────────────────────────────────────────────────────────────
 
-  ┌─ #4 AU  —  AngloGold Ashanti PLC
+  ┌─ #5 AU  —  AngloGold Ashanti PLC
   │  Sector: Basic Materials                 Action: BUY
-  │  Base Score:  75.1   Conviction Score: 116.1   Mkt Cap: $38.4B
+  │  Base Score:  75.3   Conviction Score: 116.3   Mkt Cap: $37.8B
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $75.94
+  │     Current Price : $74.79
   │     Analyst Target: $107.10  (10 analysts)
-  │     Upside        : +41.0%
+  │     Upside        : +43.2%
   │
   │  📊 QUALITY & PROFITABILITY
   │     ROE            : 44.0%
-  │     FCF Yield      : 9.3%
+  │     FCF Yield      : 9.5%
   │     Operating Mgn  : 50.4%
   │     Gross Margin   : 54.8%
   │
@@ -115,52 +143,24 @@
   │  🛡️  RISK
   │     Debt/Equity    : 0.16
   │     Beta           : 0.76
-  │     PEG Ratio      : 0.35
+  │     PEG Ratio      : 0.36
   │
   │  🏷️  SIGNAL FLAGS
   │     🔥 HG High · 🏰 Wide Moat · ⭐ Compounder · 💎 Deep Value · 💰 Income
   └────────────────────────────────────────────────────────────────────
 
-  ┌─ #5 NVDA  —  NVIDIA Corporation
-  │  Sector: Technology                      Action: STRONG BUY
-  │  Base Score:  80.2   Conviction Score: 115.2   Mkt Cap: $3.3T
-  │
-  │  💰 PRICE & TARGET
-  │     Current Price : $137.77
-  │     Analyst Target: $232.07  (58 analysts)
-  │     Upside        : +68.5%
-  │
-  │  📊 QUALITY & PROFITABILITY
-  │     ROE            : 117.0%
-  │     FCF Yield      : 2.3%
-  │     Operating Mgn  : 66.1%
-  │     Gross Margin   : 74.9%
-  │
-  │  🚀 GROWTH
-  │     Revenue Growth : 103.2%  ▲ accelerating (+62.0pp)
-  │     EPS Surprise   : N/A
-  │
-  │  🛡️  RISK
-  │     Debt/Equity    : 0.15
-  │     Beta           : 2.32
-  │     PEG Ratio      : 0.15
-  │
-  │  🏷️  SIGNAL FLAGS
-  │     🔥 HG High · 🏰 Wide Moat · 🚀 Accel Growth · 📈 Analyst Conviction · 💰 Income · 📐 Rule of 40 Elite · ⚠️ High Beta · ⚠️ Below 200 DMA
-  └────────────────────────────────────────────────────────────────────
-
   ┌─ #6 GFF  —  Griffon Corporation
   │  Sector: Industrials                     Action: BUY
-  │  Base Score:  75.9   Conviction Score: 114.9   Mkt Cap: $4.3B
+  │  Base Score:  76.1   Conviction Score: 115.1   Mkt Cap: $4.2B
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $95.85
+  │     Current Price : $94.44
   │     Analyst Target: $124.86  (7 analysts)
-  │     Upside        : +30.3%
+  │     Upside        : +32.2%
   │
   │  📊 QUALITY & PROFITABILITY
   │     ROE            : 124.0%
-  │     FCF Yield      : 16.6%
+  │     FCF Yield      : 16.8%
   │     Operating Mgn  : 22.4%
   │     Gross Margin   : 46.4%
   │
@@ -179,16 +179,16 @@
 
   ┌─ #7 DECK  —  Deckers Outdoor Corporation
   │  Sector: Consumer Cyclical               Action: BUY
-  │  Base Score:  73.5   Conviction Score: 113.5   Mkt Cap: $9.9B
+  │  Base Score:  73.4   Conviction Score: 113.4   Mkt Cap: $10.1B
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $74.42
+  │     Current Price : $75.70
   │     Analyst Target: $95.20  (23 analysts)
-  │     Upside        : +27.9%
+  │     Upside        : +25.8%
   │
   │  📊 QUALITY & PROFITABILITY
   │     ROE            : 44.0%
-  │     FCF Yield      : 8.2%
+  │     FCF Yield      : 8.1%
   │     Operating Mgn  : 23.6%
   │     Gross Margin   : 58.9%
   │
@@ -202,45 +202,45 @@
   │     PEG Ratio      : 0.41
   │
   │  🏷️  SIGNAL FLAGS
-  │     🔥 HG High · 🏰 Wide Moat · ⭐ Compounder · 💎 Deep Value · 📈 Analyst Conviction · ⚠️ Below 200 DMA
+  │     🔥 HG High · 🏰 Wide Moat · ⭐ Compounder · 💎 Deep Value · 📈 Analyst Conviction
   └────────────────────────────────────────────────────────────────────
 
-  ┌─ #8 NESR  —  National Energy Services Reunit
-  │  Sector: Energy                          Action: BUY
-  │  Base Score:  71.4   Conviction Score: 111.4   Mkt Cap: $2.0B
+  ┌─ #8 TREE  —  LendingTree, Inc.
+  │  Sector: Financial Services              Action: BUY
+  │  Base Score:  73.4   Conviction Score: 112.4   Mkt Cap: $559M
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $19.20
-  │     Analyst Target: $36.67  (9 analysts)
-  │     Upside        : +91.0%
+  │     Current Price : $39.79
+  │     Analyst Target: $51.86  (7 analysts)
+  │     Upside        : +30.3%
   │
   │  📊 QUALITY & PROFITABILITY
-  │     ROE            : 11.0%
-  │     FCF Yield      : 6.6%
-  │     Operating Mgn  : 10.0%
-  │     Gross Margin   : 13.6%
+  │     ROE            : 51.0%
+  │     FCF Yield      : 13.1%
+  │     Operating Mgn  : 8.3%
+  │     Gross Margin   : 96.5%
   │
   │  🚀 GROWTH
-  │     Revenue Growth : 70.9%  ▲ accelerating (+40.1pp)
+  │     Revenue Growth : 11.6%  ▲ accelerating (+13.6pp)
   │     EPS Surprise   : N/A
   │
   │  🛡️  RISK
-  │     Debt/Equity    : 0.28
-  │     Beta           : 0.57
-  │     PEG Ratio      : 0.17
+  │     Debt/Equity    : 1.48
+  │     Beta           : 1.80
+  │     PEG Ratio      : 0.13
   │
   │  🏷️  SIGNAL FLAGS
-  │     🚀 Rocket · 🏰 Wide Moat · 🚀 Accel Growth · 💎 Deep Value · 💰 Income · 📐 Rule of 40 Elite · ⚠️ Below 200 DMA
+  │     🔥 HG High · 🏰 Wide Moat · 💎 Deep Value
   └────────────────────────────────────────────────────────────────────
 
   ┌─ #9 VRT  —  Vertiv Holdings, LLC
   │  Sector: Industrials                     Action: BUY
-  │  Base Score:  72.2   Conviction Score: 111.2   Mkt Cap: $73.3B
+  │  Base Score:  72.1   Conviction Score: 111.1   Mkt Cap: $73.9B
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $190.33
+  │     Current Price : $191.81
   │     Analyst Target: $306.89  (30 analysts)
-  │     Upside        : +61.2%
+  │     Upside        : +60.0%
   │
   │  📊 QUALITY & PROFITABILITY
   │     ROE            : 47.0%
@@ -261,32 +261,32 @@
   │     🚀 Rocket · 🏰 Wide Moat · ⭐ Compounder · 🚀 Accel Growth · 💎 Deep Value · 📈 Analyst Conviction · 💰 Income · 📐 Rule of 40 Elite · ⚠️ High Beta · ⚠️ Below 200 DMA
   └────────────────────────────────────────────────────────────────────
 
-  ┌─ #10 HL  —  Hecla Mining Company
-  │  Sector: Basic Materials                 Action: BUY
-  │  Base Score:  71.6   Conviction Score: 110.6   Mkt Cap: $7.7B
+  ┌─ #10 NESR  —  National Energy Services Reunit
+  │  Sector: Energy                          Action: BUY
+  │  Base Score:  71.1   Conviction Score: 111.1   Mkt Cap: $2.1B
   │
   │  💰 PRICE & TARGET
-  │     Current Price : $11.53
-  │     Analyst Target: $20.38  (10 analysts)
-  │     Upside        : +76.8%
+  │     Current Price : $20.40
+  │     Analyst Target: $36.67  (9 analysts)
+  │     Upside        : +79.8%
   │
   │  📊 QUALITY & PROFITABILITY
-  │     ROE            : 23.0%
-  │     FCF Yield      : 5.4%
-  │     Operating Mgn  : 46.3%
-  │     Gross Margin   : 61.8%
+  │     ROE            : 11.0%
+  │     FCF Yield      : 6.2%
+  │     Operating Mgn  : 10.0%
+  │     Gross Margin   : 13.6%
   │
   │  🚀 GROWTH
-  │     Revenue Growth : 24.9%  ▲ accelerating (+76.0pp)
+  │     Revenue Growth : 70.9%  ▲ accelerating (+40.1pp)
   │     EPS Surprise   : N/A
   │
   │  🛡️  RISK
-  │     Debt/Equity    : 0.01
-  │     Beta           : 1.45
+  │     Debt/Equity    : 0.28
+  │     Beta           : 0.57
   │     PEG Ratio      : 0.17
   │
   │  🏷️  SIGNAL FLAGS
-  │     🔥 HG High · 🏰 Wide Moat · ⭐ Compounder · 🚀 Accel Growth · 💎 Deep Value · 💰 Income · 📐 Rule of 40 · ⚠️ Below 200 DMA
+  │     🚀 Rocket · 🏰 Wide Moat · 🚀 Accel Growth · 💎 Deep Value · 💰 Income · 📐 Rule of 40 Elite
   └────────────────────────────────────────────────────────────────────
 
 
@@ -294,14 +294,14 @@
   ────────────────────────────────────────────────────────────────────
   #   Ticker  Name                   Score  Upside   ROE%   D/E Sector                
   ────────────────────────────────────────────────────────────────────
-  1   TSM     Taiwan Semiconductor    87.3   65.8%    42%  0.15 Technology            
-  2   TNK     Teekay Tankers Ltd.     83.9   24.5%    31%  0.01 Energy                
-  3   ZVRA    Zevra Therapeutics, I   75.8  136.6%    42%  0.01 Healthcare            
-  4   AU      AngloGold Ashanti PLC   75.1   41.0%    44%  0.16 Basic Materials       
-  5   NVDA    NVIDIA Corporation      80.2   68.5%   117%  0.15 Technology            
-  6   GFF     Griffon Corporation     75.9   30.3%   124%  3.63 Industrials           
-  7   DECK    Deckers Outdoor Corpo   73.5   27.9%    44%  0.23 Consumer Cyclical     
-  8   NESR    National Energy Servi   71.4   91.0%    11%  0.28 Energy                
-  9   VRT     Vertiv Holdings, LLC    72.2   61.2%    47%  0.61 Industrials           
-  10  HL      Hecla Mining Company    71.6   76.8%    23%  0.01 Basic Materials       
+  1   TSM     Taiwan Semiconductor    87.3   66.8%    42%  0.15 Technology            
+  2   MU      Micron Technology, In   86.6   61.0%   104%  0.03 Technology            
+  3   TNK     Teekay Tankers Ltd.     83.8   20.0%    31%  0.01 Energy                
+  4   ZVRA    Zevra Therapeutics, I   75.8  137.4%    42%  0.01 Healthcare            
+  5   AU      AngloGold Ashanti PLC   75.3   43.2%    44%  0.16 Basic Materials       
+  6   GFF     Griffon Corporation     76.1   32.2%   124%  3.63 Industrials           
+  7   DECK    Deckers Outdoor Corpo   73.4   25.8%    44%  0.23 Consumer Cyclical     
+  8   TREE    LendingTree, Inc.       73.4   30.3%    51%  1.48 Financial Services    
+  9   VRT     Vertiv Holdings, LLC    72.1   60.0%    47%  0.61 Industrials           
+  10  NESR    National Energy Servi   71.1   79.8%    11%  0.28 Energy                
   ────────────────────────────────────────────────────────────────────

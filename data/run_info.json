@@ -1,14 +1,14 @@
 {
-  "run_timestamp_utc": "2026-12-18 12:10 UTC",
+  "run_timestamp_utc": "2026-12-21 14:31 UTC",
   "elapsed_minutes": 4.3,
   "total_stocks": 341,
-  "strong_buy": 6,
-  "buy": 157,
-  "hold": 167,
+  "strong_buy": 5,
+  "buy": 156,
+  "hold": 169,
   "sell": 11,
-  "avg_score": 61.3,
-  "wide_moat_count": 183,
-  "narrow_moat_count": 142,
+  "avg_score": 61.2,
+  "wide_moat_count": 184,
+  "narrow_moat_count": 140,
   "hg_rocket_count": 9,
-  "hg_high_count": 268
+  "hg_high_count": 267
 }
